@@ -1,1 +1,1 @@
-launchdarkly-server-sdk>=9.12
+launchdarkly-server-sdk>=9.21.0
